@@ -1,0 +1,68 @@
+.restaurant-item {
+  width: 30%;
+  margin-bottom: 30px;
+}
+
+.restaurant-link {
+  text-decoration: none;
+  display: flex;
+}
+
+.restaurant-image {
+  width: 160px;
+  height: 120px;
+  border-radius: 10px;
+  margin-right: 15px;
+}
+
+.restaurant-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.restaurant-name {
+  font-size: 20px;
+  color: #334155;
+  margin: 0;
+}
+
+.restaurant-cuisine {
+  color: #64748b;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+}
+
+.star-icon {
+  color: #ffcc00;
+  margin-right: 5px;
+}
+
+.rating {
+  color: #1e293b;
+  margin-right: 5px;
+}
+
+.reviews {
+  color: #64748b;
+}
+
+@media screen and (max-width: 768px) {
+  .restaurant-item {
+    width: 100%;
+  }
+
+  .restaurant-image {
+    width: 140px;
+    height: 100px;
+  }
+
+  .restaurant-name {
+    font-size: 18px;
+  }
+}

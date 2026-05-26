@@ -1,0 +1,165 @@
+.restaurant-details-container {
+  min-height: 100vh;
+}
+
+.loader-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.restaurant-banner {
+  background-color: #333333;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.restaurant-image {
+  width: 300px;
+  height: 220px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.restaurant-info {
+  margin-left: 30px;
+}
+
+.restaurant-name {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.restaurant-cuisine {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.restaurant-location {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.rating-cost-container {
+  display: flex;
+  align-items: center;
+}
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.star-icon {
+  color: gold;
+}
+
+.vertical-line {
+  height: 50px;
+  margin-left: 20px;
+  margin-right: 20px;
+  border: 1px solid #e2e8f0;
+}
+
+.reviews-text {
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+.food-items-list {
+  list-style-type: none;
+  padding: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.food-item {
+  width: 45%;
+  display: flex;
+  margin-bottom: 30px;
+}
+
+.food-image {
+  width: 200px;
+  height: 160px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.food-details {
+  margin-left: 20px;
+}
+
+.food-name {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.food-cost {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.add-button {
+  background-color: transparent;
+  border: 2px solid #f7931e;
+  color: #f7931e;
+  padding: 6px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.quantity-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.quantity-button {
+  border: 1px solid #334155;
+  background-color: transparent;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .restaurant-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .restaurant-image {
+    width: 100%;
+    height: 220px;
+  }
+
+  .restaurant-info {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  .food-item {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .food-image {
+    width: 100%;
+    height: 220px;
+  }
+
+  .food-details {
+    margin-left: 0;
+    margin-top: 15px;
+  }
+}

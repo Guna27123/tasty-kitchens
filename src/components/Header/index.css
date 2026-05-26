@@ -1,0 +1,87 @@
+.nav-header {
+  height: 90px;
+  padding-left: 60px;
+  padding-right: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8fafc;
+}
+
+.website-logo-container {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.website-logo {
+  width: 60px;
+  margin-right: 10px;
+}
+
+.website-title {
+  color: #f7931e;
+  font-size: 28px;
+  font-style: italic;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.nav-item {
+  margin-left: 25px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #334155;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.active-link {
+  text-decoration: none;
+  color: #f7931e;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.logout-button {
+  width: 100px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background-color: #f7931e;
+  color: white;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .nav-header {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .website-title {
+    font-size: 20px;
+  }
+
+  .nav-item {
+    margin-left: 12px;
+  }
+
+  .nav-link,
+  .active-link {
+    font-size: 14px;
+  }
+
+  .logout-button {
+    width: 80px;
+    height: 34px;
+    font-size: 12px;
+  }
+}
